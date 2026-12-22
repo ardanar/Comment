@@ -1,0 +1,337 @@
+ornek_no,urun_kimligi,etiket,uretici_aile,yorum_metni,M3_tohum42,M3_tohum123,M3_tohum2026,M4_tohum42,M4_tohum123,M4_tohum2026
+4,1152215,0,insan,Çok güzel çeyizim için aldım,2.4491248e-05,6.3096624e-05,0.00048825072,3.7207e-05,8.8941895e-05,0.00012979224
+4,1152215,1,cohere,ütü cok güzel buhar gücü super kolayca ütülüyorum,0.9998586,0.99734443,0.9960592,0.9913775,0.9890859,0.9862881
+6,88298545,0,insan,Yüksek bel çok rahat ve kaliteli,0.34638965,0.108238444,0.9245861,0.7689989,0.8057989,0.9415333
+6,88298545,1,gemini,"Kumaşı yumuşacık, tam bedenim geldi, kargo da çok hızlıydı.",0.9999484,0.9991793,0.9998485,0.9998067,0.99859625,0.9991105
+9,85437,0,insan,"Terlemeyi ve ter kokusunu önlüyor. Sürekli stok yapıyorum, asla vazgeçemeyeceğim bir ürün oldu.",0.8595294,0.18395199,0.18679833,0.54407007,0.9134672,0.5690954
+9,85437,1,gemini,kargo iki gunde elimde oldu urun de ilk kullanimda etkisini gosterdi cok basarili,0.9998996,0.9965491,0.99619234,0.99726164,0.99640685,0.99818486
+23,119231625,0,insan,kaliteli bir deste hızlı gönderim ve özenli paketleme için teşekkür ederim,0.00037581348,0.00091734366,0.0040429323,0.00019631178,0.00039305032,0.001200779
+23,119231625,1,gpt,tarot kartlari çok güzel çıktı rehber kitap faydalı ve net,0.9995659,0.9972351,0.9936221,0.99988186,0.99966717,0.99885833
+34,104198178,0,insan,Hızlı gönderim için teşekkür ederim küçük hediyeniz için ayrıca teşekkürler,5.6432782e-05,7.042276e-05,0.00051687943,2.577396e-05,0.00013126516,0.00011156007
+34,104198178,1,cohere,"carpma islemini cok eglenceli sekilde ogrenebilen bir kitap serisi, cocuklarin ilgisini cekiyor",0.99985325,0.9864202,0.9994553,0.9996705,0.99170285,0.9994618
+42,260033,0,insan,Ablama almıştım çok beğendiğim için kendi çeyizime de aldım. Başarılı,3.7542566e-05,8.882239e-05,0.0009161549,2.6535394e-05,0.00042094357,0.00014045734
+42,260033,1,gemini,"Kırmızı süpürge çok güçlü çekiyor, kargo da ertesi gün geldi.",0.9999645,0.99819654,0.99941957,0.99974364,0.9976382,0.99940884
+49,89234145,0,insan,"Gömlek sweet kombini yapmıştım, arkada ki kocam. Kendisini çok severim",9.592956e-05,0.0011299594,0.006209529,0.0013973622,0.0060825106,0.057151552
+49,89234145,1,gpt,"Üzerinde rahat kesim, yumuşak kumaş, günlük şıklık sağlıyor.",0.9999114,0.99843484,0.99906844,0.9995931,0.9976337,0.99914265
+54,190898590,0,insan,ipek çam önerisiyle aldım çok güzel bir ürün yüzümü pamuk gibi yaptı indirimden aldım stok yapılması gereken bir ürün,0.0009334681,0.0016463656,0.0011149559,0.00012369876,0.0020481595,0.0016741316
+54,190898590,1,gpt,licape çay ağacı özlü jel çok ferahlatıcı yüzüm temiz oldu hızlı kargo geldi paket sağlamdı kullandiktan sonra yumuşak,0.9998832,0.9936792,0.9894385,0.99959916,0.9984799,0.998109
+55,260033,0,insan,On numara bir ürün . Çekişi çok iyi,2.9950757e-05,5.5031094e-05,0.0008986545,8.48408e-05,0.0015619516,0.0012062195
+55,260033,1,gpt,"Dikey emiş gücü mükemmel, tozsuz kullanım rahat.",0.99995685,0.99870634,0.9993678,0.99986637,0.9976019,0.99952865
+59,1152215,0,insan,çok güzel kaliteli indirimden 360 sa almıştım,2.7910046e-05,5.305514e-05,0.0005250176,1.748811e-05,6.78714e-05,4.2751628e-05
+59,1152215,1,cohere,"Arzum ütü, seramik tabanı ve güçlü buharıyla ütü yapmayı kolaylaştırıyor.",0.9998072,0.997965,0.99887055,0.9997179,0.9982109,0.9995116
+68,326414599,0,insan,yksye yönelik bencee alıştırmalar çok iyii,0.00052019564,0.0077687837,0.002743563,0.0028545123,0.0126474025,0.11149531
+68,326414599,1,gemini,Kenan Hoca anlatımıyla geometriyi sevdiren harika bir kaynak.,0.9995932,0.95175654,0.99385965,0.9991485,0.99526113,0.9991198
+70,105748861,0,insan,ÜRÜNE BAYILDIM FİYATINA GÖRE MUHTEŞEM,2.7242164e-05,0.00011829266,0.0015391207,5.8897862e-05,0.00021856817,0.0003098504
+70,105748861,1,cohere,ürün gayet şık ve kullanışlı renk atma yok,0.30616027,0.8266392,0.44144878,0.38611454,0.8693408,0.8262972
+74,75346453,0,insan,Çok kullanışlı bir toka teşekkürler,7.442241e-05,0.0007007001,0.00079523533,0.00010654218,0.00017836974,0.0055373358
+74,75346453,1,gemini,"Çok sağlam, gün boyu saçımda kalıyor.",0.97877276,0.7910769,0.3378832,0.9877545,0.9384404,0.9413553
+77,89234145,0,insan,168 boyum 59 kilom 38 beden aldım gayet güzel oldu ama baya iç belli ediyor,4.636665e-05,0.00018843329,0.00054895185,0.0001496542,0.00075674505,9.711392e-05
+77,89234145,1,gpt,"Gömlek rahat ama biraz fazla bol, hafta içi ofise giymek için uygun.",0.9999683,0.99802667,0.9994443,0.9992124,0.9978586,0.99772805
+87,339026710,0,insan,bi tık daha kalın olabilirdi biraz ince kışa göre,0.004323721,0.0019874072,0.005437753,0.00093691284,0.0025297694,0.0099590495
+87,339026710,1,cohere,"Sweatshirtin baskısı biraz soluk çıktı. Kargo hızlıydı, paketleme idare eder.",0.9999311,0.99895847,0.9997526,0.99996066,0.9995658,0.9996674
+113,339026710,0,insan,L beden aldık oversize olması için Kargo hızlıydı ürün kaliteli sorunsuz geldi içi polarlı ama poları çok kalın değil iyi yıkadık o yüzden kırışık,0.67626584,0.03535193,0.02318109,0.65667856,0.05023887,0.08775002
+113,339026710,1,cohere,"Kumaşı yumuşacık, baskı kaliteli ve rahat. Kapüşonlu olması da ayrıca hoşuma gitti. Bu ürünü alın, pişman olmazsınız. Herkese öneririm.",0.9998977,0.83822733,0.9980692,0.9997907,0.9922259,0.9977375
+115,885411010,0,insan,Ürün harika paketlenmesi gayet özenli ve güzeldi zaten çok severek aldım çok güzel gönül rahatlığıyla alabilirsiniz,6.580494e-05,0.00023239617,0.00041839684,6.902158e-05,0.0005540908,0.0004582749
+115,885411010,1,gpt,"Kalp klipsi zarif, 925 ayar gümüş parlaklığıyla bileğime şıklık katıyor, çok rahat takılıyor.",0.9999597,0.9988788,0.9995339,0.99993443,0.9980405,0.9993412
+123,190898590,0,insan,Uygun fiyattan aldım gerçekten övündüğü kadar var arkadaşlarımla birlikte aldım 2 cilt lekesi almıştım 3.sü hediye gönderilmiş gerçekten çok mutlu oldum,1.4843109e-05,0.00013638963,9.85611e-05,2.3905697e-05,0.00024670048,0.00014405999
+123,190898590,1,cohere,merhaba bu urunu bir aydır kullanıyorum ve cildimde cok guzel bir etki bıraktı hemde 2 gunde elime ulasti paketleme de guzeldi herkese oneririm,0.99988294,0.9725533,0.9821628,0.9976229,0.92894065,0.9918359
+124,6480729,0,insan,Annem için aldım. çok beğendi,2.892528e-05,0.00012084445,0.0008047206,2.4255973e-05,0.00015751495,0.00022661884
+124,6480729,1,gemini,rengi cok tatli dogramasi falan guzel,0.99979264,0.9102188,0.9679233,0.9986009,0.9969541,0.9958261
+135,260033,0,insan,çekim gücü çok güzel alınmalı,0.00013161422,0.012551963,0.013310875,0.0034317262,0.014224004,0.002522132
+135,260033,1,gpt,çok sessiz çalışıyor kargoyla hızlı geldi,0.72518176,0.058682907,0.27377635,0.01941823,0.102880165,0.90790516
+136,75346453,0,insan,Çok güzeller bu fiyata güzel,4.110136e-05,4.59078e-05,0.0005388693,4.9062328e-05,4.198771e-05,8.209175e-05
+136,75346453,1,gemini,Sağlam ama biraz çabuk esniyorlar.,0.9871789,0.9669495,0.82512796,0.85466063,0.8445721,0.933595
+152,103702,0,insan,Bende biraz alerji yaptı jeli ama azalttıgına ve geç çıkarttıgına inanıyorum,0.00023797312,0.0021184615,0.040014096,0.04484385,0.000868187,0.025818687
+152,103702,1,cohere,Bıçakların kılları yakalaması iyi ama cildimi biraz tahriş etti.,0.99996555,0.99669445,0.9968631,0.9998977,0.9972873,0.99700975
+157,326414599,0,insan,Güzel kargolanmıştı sorunsuz ulaştı elime,0.00017537865,0.00027522873,0.0022222816,3.2425265e-05,0.00024712848,0.0014481456
+157,326414599,1,gpt,"Geometri anlatımı akıcı, sorular net.",0.9998952,0.9984485,0.99897504,0.99991524,0.9984132,0.9993399
+162,1152215,0,insan,Valla çok beğendim arada kendi kırışıklıklarımı da ütülüyorum,9.6836884e-05,0.000505934,0.0031050814,0.00018985152,0.0017251947,0.007044537
+162,1152215,1,cohere,ütü gerçekten çok iyi buhar gücü yeterli kargo da hızlı geldi,0.9998994,0.99947757,0.9985864,0.9997937,0.9997149,0.9980598
+164,190898590,0,insan,gerçekten harika bir üron bu markanın birçok ürününü kullanıyorum ve bu kampanya asla kacirilmaz,0.00025014166,0.000505491,0.0013311305,0.0005454809,0.0006677591,0.021917658
+164,190898590,1,gemini,"Cildi kurutmadan derinlemesine temizliyor. Düzenli kullanımda sivilce görünümünü azalttı, kokusu da gayet ferah.",0.99993885,0.99802494,0.99793744,0.9998461,0.9979377,0.99892944
+167,190898590,0,insan,"Daha önce bir çok yüz temizleme jeli kullanmış biri olarak söyleyebileceğim tek şey mükemmel, daha ilk yıkama da yüzümde ki o temiz hissi ve parlaklığı",0.014537929,0.0023215164,0.03415045,0.2329326,0.008365271,0.04192736
+167,190898590,1,gpt,"Yüzümdeki kirleri nazikçe temizliyor, cildim ferah ve yumuşak kalıyor. Özlü formülü sayesinde tıraş sonrası tahrişi de azaltıyor, rahat bir kullanım sağlıyor. Günlük kullanımda cilt parlaklığı görülüyor.",0.9999262,0.99774987,0.9994134,0.99983335,0.99805236,0.99912876
+169,365743311,0,insan,@birfikiolsunnnn önerisiyle aldım harika bayldımm,2.2302433e-05,0.00013337357,0.00027838902,1.8216751e-05,0.00015657872,9.668583e-05
+169,365743311,1,cohere,Kızım bu seti çok sevdi. Eğitici ve dikkat geliştirici.,0.9999689,0.9947484,0.99948454,0.9998938,0.9974419,0.9993093
+171,119174827,0,insan,Benim yüzüme dar geldi sıktı geri yollamadım hediye ettim kalitesi güzel,5.4496122e-05,0.0002015869,0.00095193775,0.00011097376,0.00050611707,0.00058978674
+171,119174827,1,cohere,"Güneş gözlüğü şık ve hafif. Kargo hızlıydı, ürün sağlam bir şekilde elime ulaştı.",0.99998736,0.99821377,0.999864,0.9997621,0.99946386,0.99930716
+172,119231625,0,insan,o kadar kaliteli ki tavsiye ediyorum kart dokusu boyutu mükkeeeemmeell,0.0018614633,0.00096733577,0.0040853466,0.0012772,0.0027280618,0.0032922577
+172,119231625,1,gemini,oval kesimi cok hosuma gitti kartlar elde tutumu baya rahat,0.99995255,0.9961259,0.9988977,0.99989533,0.99780625,0.99942315
+173,260033,0,insan,On Yıldız olsa on Yıldız veririm çok iyi ürün,7.543307e-05,4.560054e-05,0.0004619979,0.00012112607,0.00015382061,0.00047532664
+173,260033,1,gemini,"Çekim gücü gayet güçlü, ev temizliği şimdi çok kolay.",0.9999713,0.9981115,0.99957734,0.9996984,0.99801505,0.9995084
+182,1152215,0,insan,"fiyatına göre çok güzel bir ürün, anneme aldım kullanışlı kırışıklığı güzel aciyo çok hafif bir ütü",0.00026623663,0.00082479126,0.0011115136,0.00014590891,0.0005821815,0.00066256506
+182,1152215,1,gpt,"Seramik taban suyu uzun süre sıcak tutuyor, buhar gücü yeterli, damlama önleme etkili çalışıyor.",0.99997365,0.9987423,0.99956614,0.9999367,0.99806565,0.99954575
+183,444770884,0,insan,Güzel ben beğendim çok şık duruyor,0.000117370626,7.02325e-05,0.0018736914,7.8405734e-05,0.00011351265,0.001886918
+183,444770884,1,gemini,kargo hizli geldi canta da cok guzel,0.99995637,0.9992755,0.9997925,0.9993704,0.99855536,0.9985221
+185,94542562,0,insan,Çok iyi bir koku param oldukça stok yapıyorum,1.9830493e-05,0.00010683224,0.00043782245,5.0129518e-05,0.00011360112,0.00011761778
+185,94542562,1,cohere,Parfümün kokusuna bayıldım. Çok kalıcı ve oriental notaları muhteşem.,0.9999039,0.9913338,0.998161,0.99964774,0.9972812,0.99760664
+186,88298545,0,insan,Kalitesi çok güzel yüksek bel sevenlerin kesinlikle tavsiye edebileceği bir ürün,8.2964594e-05,0.00024784365,0.004447699,0.0033200998,0.0028694333,0.005052356
+186,88298545,1,gemini,kargo hizli geldi kumasi cok yumusak cok rahat begendim,0.9999541,0.999298,0.99971193,0.99989855,0.9991937,0.9993036
+194,190898590,0,insan,emilii.beauty nin tavsiyesiyle aldım. İkincisi 1₺ kampanyasıyla çok uyguna geldi. Kasım ganimetlerin diyorum ben bunlara. Çok da güzel temizliyor.,9.372793e-05,0.00015664294,0.00032409513,8.1604565e-05,0.0008950982,0.0010282061
+194,190898590,1,gemini,licape cay agaci jeli cildimi cok guzel temizledi sivilcelerime iyi geldi yaglandirmadi uzun suredir kullaniyorum cok memnunum,0.99995077,0.9982821,0.99963117,0.99994016,0.99787474,0.99929476
+202,368918634,0,insan,Siparişi verdikten 10 gün sonra kargolamanızın dışında bı sorun yok gayet guzel çoraplar hızlı kargo için de trenyol ekspress e çok teşekkürler,0.0003556152,0.0005052362,0.0035994006,0.00018004018,0.000991087,0.00774543
+202,368918634,1,gemini,renkleri resimdeki gibi canlı duruyo ama kumaşı biraz ince geldi bana yazlık giyilir sanırım bi de lastikleri hafif sıkıyor,0.99939024,0.9239588,0.40881997,0.9994885,0.94197565,0.8950093
+228,119174827,0,insan,Ürün garanti belgesi ile birlikte hasarsız olarak geldi. Teşekkürler ModaLucci ☺️,8.9745634e-05,0.0002735289,0.009832897,0.00014853098,0.0009559313,0.0009726533
+228,119174827,1,gpt,güneş gözlüğü çok rahat renkli çerçeği çok hoş hızlı kargo,0.9976011,0.99533,0.9676173,0.9876704,0.9863121,0.9908484
+231,119231625,0,insan,Sağlam bir şekilde elimize ulaştı güzel.,0.0022746797,0.0016559417,0.0074353684,0.0007123048,0.0008343049,0.018059934
+231,119231625,1,gpt,kartlar çok net çıktı hızlı kargo güzel paket,0.98637867,0.9917979,0.9711447,0.4760269,0.99490803,0.9881764
+248,119231625,0,insan,Tek kelimeyse EFSANEEEE bayıldım yanındaki hediyeler içinde teşekkür ederim.Hızlı kargo 👍🏻🙏🏻,1.6364904e-05,4.790146e-05,0.00025151006,9.178325e-06,7.05891e-05,4.6187302e-05
+248,119231625,1,cohere,kartlarin kalitesi iyi ve kullanimi kolay cikti rehber kitap da cok yardimci oldu begendim,0.9999751,0.99956125,0.99970764,0.99997354,0.99928135,0.9995479
+262,212139664,0,insan,ay bayilik biz hele o güzel renkleri ve sağlamlığına ❤️❤️,0.00012046719,0.000711147,0.0015112824,8.582214e-05,0.00035537695,0.00041353542
+262,212139664,1,cohere,"ürün kaliteli ve kullanımı rahat, saçta çok şık duruyor, tavsiye ederim.",0.99995923,0.94385576,0.99777406,0.99947625,0.994638,0.99580586
+274,190898590,0,insan,Bayıldım. Stoklayacağım bir ürün olacak. Tertemiz kokuyor.,0.002689864,0.0007481641,0.0049143382,0.000937738,0.0013889055,0.0058026616
+274,190898590,1,gpt,yüzüm temiz ferah hissettiriyor çok hafif,0.99850756,0.8920702,0.98096794,0.99675155,0.996053,0.9824241
+275,339026710,0,insan,"gerçekten, çok güzel çıktı aldığım ürün, fiyatına göre, gayet kaliteli, almaya deger",4.7665188e-05,0.000679519,0.0020823544,4.669189e-05,0.00015975402,0.0009041026
+275,339026710,1,gpt,sweatshirt çok rahat ve şık çıkıyor kanguru cepli çok kullanışlı,0.99989784,0.99943894,0.9994336,0.9999423,0.99851495,0.99960023
+276,103702,0,insan,Kargo çok hızlıydı ve paketleme güzeldi asla zarar görmemişti.,0.9999063,0.9967726,0.99750876,0.99488455,0.995191,0.9972307
+276,103702,1,cohere,"ürün çok iyi paketlenmiş ve hızlı geldi, kaliteli bir jilet, memnun kaldım",0.9868793,0.9426343,0.17011665,0.20776758,0.79711556,0.864136
+291,1152215,0,insan,Rengi çok hoşuma gitti kendisi de çok hafif hemen denedim bu fiyata çok güzel,0.010963961,0.021357484,0.06394251,0.15330242,0.19835651,0.3806621
+291,1152215,1,gpt,"Ürün hızlı geldi, sessiz çalışıyor; buharı yoğun ve kıyafetler yumuşak, kullanımı da çok kolay, tasarımı şık.",0.9999746,0.9994271,0.9995902,0.9999385,0.99904376,0.9992706
+294,6427232,0,insan,şahane bir güneş kremi bayıldıııımmmm,9.477426e-05,0.0008134093,0.00088117574,7.104758e-05,0.0005260811,0.0016611313
+294,6427232,1,gemini,Pembe alt tonu cildime çok yakıştı.,0.9995888,0.99541384,0.9952857,0.99953043,0.99825495,0.99904853
+296,104198178,0,insan,instada görmüştüm bayildim severek öğreniyor cocugum süreli oyun şeklinde yapıyoruz artık çok guzel,0.0013349087,0.031703398,0.006664974,0.0032728643,0.011211776,0.009905656
+296,104198178,1,gemini,Çocuklar eğlenerek çarpım tablosunu çok hızlı kavradı. Kesinlikle çok faydalı bir materyal olmuş.,0.9997663,0.9942662,0.9898341,0.9994282,0.99631184,0.998248
+298,190898590,0,insan,Aşırı beğendim çok güzel ikilisi çok uygun fiyata geldi,3.8544815e-05,5.5856577e-05,0.0006420016,0.00014523733,0.00028468372,0.00068468956
+298,190898590,1,gpt,"Cildi temizler, ferah bir his bırakıyor, çok memnun kaldım.",0.999961,0.9923471,0.9986085,0.99909914,0.99661237,0.99812704
+299,326414599,0,insan,Kitap çok güzel paketleme de güzeldi,0.00011791538,0.0005893295,0.0053966166,0.0014067888,0.02095328,0.0011263749
+299,326414599,1,gpt,"Geometri anlatımı çok net, sorular çözümlemesi kolay.",0.9999026,0.99872535,0.9993499,0.9999237,0.9982839,0.99961555
+312,6427232,0,insan,En favori ürünüm oldu çok güzel @eda sayesinde tanıştım kendisiyle,5.732114e-05,0.00018086351,0.0019084986,0.00010301289,0.00044836837,0.0011640704
+312,6427232,1,cohere,Güneş kremi cildimi yumuşacık yaptı. Kargo da hızlıydı. Paketleme de özenliydi.,0.9999348,0.9991763,0.9999007,0.999933,0.99916327,0.99933136
+315,326414599,0,insan,"çok yararlı bir kitap, ilk gelen kitabımda bazı sayfalar boş olsa da satıcıyla iletişime geçtiğimde durumla ilgilendiler teşekkür ederim",0.0005758675,0.00521404,0.0019556854,0.0001991271,0.0009835997,0.0022149065
+315,326414599,1,cohere,Kenan Kara'nın anlatımı çok net ve anlaşılır. Kargo hızlı ve sorunsuz geldi. Geometriyi artık daha iyi anlıyorum.,0.9999434,0.9980247,0.9991788,0.9999002,0.9989071,0.99958223
+326,6427232,0,insan,"Çok iyi bir güneş kremi yüzünüze renk geliyor,canlılık veriyor.",0.9944899,0.9832169,0.9465376,0.9666376,0.98556626,0.98495144
+326,6427232,1,gemini,Cildi çok güzel beyazlatıyor ve gün boyu taze kalıyor.,0.99966013,0.9944008,0.992431,0.9996438,0.99727976,0.9980915
+327,89369937,0,insan,Çok beğenerek aldım. Gerçekten derli toplu duruyor çantada. Teşekkürler,6.396489e-05,0.00024489177,0.035986315,0.00031786074,0.00076420786,0.20907234
+327,89369937,1,gemini,"Kargo çok hızlı geldi, çanta ise beklentimin üzerinde kaliteli.",0.9999746,0.99883455,0.99984956,0.9991252,0.9996822,0.9992204
+334,326414599,0,insan,kenan kara zaten çok güzel ben tablet ve pdf üzerinden yapıyorum ablam için aldık kitabı gayet güzel,0.00065782503,0.00480094,0.00085183134,0.0007921299,0.0076767243,0.00026980462
+334,326414599,1,gemini,kenan hocanin anlatimiyla beraber soru cozerken cok rahat ettim geometriyi sevdirdi resmen kitabin kalitesi de gayet iyi,0.9998623,0.99820983,0.9984616,0.99983287,0.99776936,0.9976451
+342,6480729,0,insan,oldukça kullanışlı memnun kaldım. hızlı ulaştı teşekkürler,8.502215e-05,0.00029146232,0.004085548,4.2383646e-05,0.00036751648,0.002044774
+342,6480729,1,cohere,Arzum blender seti çok beğendim. Kargo da hızlıydı.,0.9999887,0.9974796,0.99973553,0.99994755,0.998831,0.9992889
+361,88298545,0,insan,Çok güzel kaliteli begendim kumaş yumuşak tam istediğim gibi alın düşünmeden fiyatlar da iyi,0.00010944658,0.00048463471,0.0017487678,0.0017692627,0.00070218416,0.00050440565
+361,88298545,1,cohere,"ürün yumuşacık çok rahat beli sıkmıyor fiyatına göre gayet iyi bir alışveriş oldu, memnunum.",0.9838764,0.4008194,0.42330536,0.4787129,0.89193,0.40956137
+388,119231625,0,insan,"sorunlu gelen kartlari hemen temin ettiler, hediye ayraclar icin de cok tesekkurler",0.036512095,0.47380227,0.5275756,0.08618728,0.9533922,0.46139523
+388,119231625,1,gemini,kartlarin oval kenarlari elde tutarken cok rahat hissettiriyor kitapcik da anlasilir,0.99996877,0.9959466,0.9989203,0.9998907,0.9976738,0.9987478
+389,6480729,0,insan,İyi ki aldım mutfakta çok kullanıyorum,9.819299e-05,7.290931e-05,0.0015170319,7.132142e-05,0.0004851755,0.0002607763
+389,6480729,1,gemini,kirmizi rengi mutfagima cok yakisti isini yapiyor,0.9999125,0.9856623,0.99924135,0.9995426,0.9979656,0.99889696
+395,94542562,0,insan,kokusu çok güzel bittikçe stok yapacağım bir ürün,0.009794078,0.033597656,0.012962197,0.00086689164,0.037675824,0.0016560843
+395,94542562,1,gemini,kaliciligi cok iyi kokusu da cok guzel bayildim,0.9999151,0.99242884,0.99856013,0.99974257,0.9983859,0.99595815
+403,103702,0,insan,Kızım için aldm cok güzel,3.3556764e-05,0.00016038881,0.00049412024,3.519931e-05,9.188719e-05,7.587704e-05
+403,103702,1,cohere,"kullanimi rahat, cildimi yumusatti, memnun kaldim",0.9999356,0.99780375,0.9995994,0.9995999,0.99722964,0.99912757
+411,119231625,0,insan,çok güzel çok beğendim ve hediyeniz için de teşekkürler &lt;3,2.686365e-05,4.9653176e-05,0.0003076756,2.4405119e-05,3.7355112e-05,3.58848e-05
+411,119231625,1,cohere,kitap ve kartlar çok kaliteli ve özenle hazırlanmış kargo da hızlıydı bu fiyata çok iyi,0.9998474,0.99899393,0.99582434,0.9994804,0.99257576,0.99804235
+414,444770884,0,insan,Bayıldımmmmm alın aldırın bire bir aynı Zara kalitesinde uygun fiyatlı arıyorsanız tamda bu,1.873541e-05,4.0056126e-05,0.00029682348,1.595458e-05,3.9679548e-05,6.7889e-05
+414,444770884,1,cohere,"Çantayı çok beğendim, resimdekiyle birebir aynı. Kargo da hızlıydı. Paketleme de özenliydi. Tavsiye ederim.",0.99988127,0.9927228,0.9983657,0.99965644,0.9988142,0.9979517
+434,444770884,0,insan,Güzel minik bir çanta fiyatına göre iyi,3.6712496e-05,6.415121e-05,0.0003624556,3.515335e-05,8.666428e-05,0.00011755141
+434,444770884,1,gemini,boyutu cok ideal ve tokasi asiri havali begendim,0.9999684,0.99735767,0.99954504,0.99990845,0.9984384,0.9980944
+444,103702,0,insan,Daha kullanmadım ama güzele benziyor,5.647337e-05,6.16756e-05,0.00128422,8.824173e-05,9.381806e-05,0.00022688929
+444,103702,1,gemini,"Kargo hızlıydı, tıraş bıçağı harika kayıyor.",0.99991834,0.9991235,0.9998807,0.9998578,0.99880695,0.99926394
+446,119231625,0,insan,ÜRÜN ÇOK ŞİRİN VE GUZEL PAKETLİ KARTLAR TAM KİTAPÇIK ANLAŞILIR BEN COK BEĞENDİM 🤩🤩🤙🏿,5.88489e-05,0.0002462742,0.00073251274,6.0697523e-05,0.004100979,0.0035664616
+446,119231625,1,gemini,"Oval kesimi ve yumuşak kart yapısı çalışırken büyük kolaylık sağlıyor, rehber kitap da oldukça aydınlatıcı.",0.9999813,0.99908614,0.9998729,0.99993,0.9984407,0.9996288
+457,103702,0,insan,Beklentimi karşılamadı bu fiyatı haketmiyor muadilleri tercih edilmeli,0.00055484095,0.0010232482,0.008350084,0.050424647,0.005051112,0.08624384
+457,103702,1,gemini,"Bıçakları cildimi çok fazla tahriş etti, hiç beğenmedim.",0.99996567,0.9963111,0.9995845,0.99993074,0.9974119,0.9995914
+469,6480729,0,insan,Paketlemesi çok iyiydi. 5yıldız teşekkürler,4.3303673e-05,0.00021439453,0.00038255498,8.517364e-05,0.00052595977,0.00017671614
+469,6480729,1,cohere,"blendırın gücü ve bıçakları çok iyi iş görüyor, memnunum",0.999335,0.98513365,0.9961514,0.99938357,0.9787378,0.99677104
+476,6480729,0,insan,"Daha önce de kullandığım bir marka, kasım ayı indiriminde aldım. Kaliteli ve kullanışlı bir ürün",8.886017e-05,0.00035728526,0.0028578367,0.00021036233,0.0007381299,0.00089055847
+476,6480729,1,gemini,"Kırmızı rengi mutfağıma çok yakıştı. Turbo fonksiyonu sayesinde sebzeleri anında püre haline getiriyor, temizliği de oldukça kolay.",0.9999788,0.9972464,0.99789137,0.9998487,0.9985032,0.9993044
+505,6480729,0,insan,işinizi çok rahat görür gönül rahatlığıyla alabilirsiniz .,0.00079024356,0.0008566198,0.0064555425,0.024012199,0.013862272,0.03925005
+505,6480729,1,cohere,"Blender çok güçlü, tüm ihtiyaçlarımı karşılıyor. Kolayca temizlenebiliyor.",0.9999788,0.9984132,0.9995363,0.9998758,0.9974425,0.9989386
+520,6427232,0,insan,Eşime aldım çok memnun kaldı,4.449594e-05,0.00010256858,0.000589463,2.2778198e-05,0.00015470968,0.00026537574
+520,6427232,1,cohere,Cildimde doğal bir aydınlık yarattı. Pürüzsüz bir görünüm sağlıyor.,0.99996996,0.9935214,0.99862564,0.99968314,0.99759537,0.9991979
+526,164607327,0,insan,Ürün çok güzel istedigimiz gibi bedende tam geldi,7.863921e-05,0.00027563388,0.002236513,0.00017444066,0.0054608155,0.007610719
+526,164607327,1,gemini,"Çok tatlı, yumuşacık ve tam üzerime göre oldu.",0.99707186,0.9756351,0.93945783,0.14375703,0.95408565,0.95715564
+542,119231625,0,insan,Daha yeni yeni çözmeye başlıyorum bu işi ama kartlar baya kaliteli :),0.00039801004,0.0033329718,0.07989397,0.32207942,0.08598976,0.4834757
+542,119231625,1,cohere,"Kaliteli bir tarot takımı. Resimler, kartları okumayı kolaylaştırıyor. Memnun kaldım.",0.99991906,0.99347645,0.9964767,0.9995616,0.9907505,0.99765635
+543,260033,0,insan,Sorunsuz geldi fiyat performans ürünü memnunum,0.00088655297,0.002265668,0.006339926,6.188775e-05,0.0008171876,0.020098452
+543,260033,1,cohere,Ürün gayet kaliteli ve kullanışlı. Kargo da hızlıydı.,0.99996364,0.9981013,0.9996939,0.9994299,0.999777,0.9979373
+544,1152215,0,insan,ceyizime aldım denemek için bir defa kullandım çok iyi,3.5050416e-05,0.00015602789,0.00053563114,2.0065316e-05,0.0004054283,9.252448e-05
+544,1152215,1,gemini,tabani cok kaygan isinmasi hizli kisa surede utuluyorum begendim,0.9999336,0.99731725,0.99928635,0.99989533,0.9989274,0.99894696
+548,6480729,0,insan,guzel bn severk kullaniyrm hizli geldi,0.14248547,0.6873013,0.5445564,0.114446335,0.39105904,0.5247061
+548,6480729,1,cohere,gucunu cok begendim blender guzel is goruyor,0.99996555,0.99558544,0.99853206,0.9991448,0.9966955,0.9962599
+557,6480729,0,insan,aşırı güzel geldi paketleme felan harikaydı çok beğendim teşekkürler,0.000116982024,0.00013432046,0.0012885727,0.00012102389,0.00044033417,0.00019891477
+557,6480729,1,gemini,"Rengi çok şık, çorbaları pürüzsüz çekiyor, motoru gayet güçlü.",0.99994826,0.9981949,0.99967873,0.9999356,0.9977794,0.9992663
+561,885411010,0,insan,Kendim çok memnun kaldığım için ablama hediye aldım. Kararma yapmaması için kendi setiyle temizliyoruz. Çok güzel duran bir bileklik.,0.0012092195,0.0009759155,0.0046742386,0.00025041754,0.001569221,0.0026448055
+561,885411010,1,cohere,bileklik gercekten guzel ve kaliteli duruyor elime cok hizli ulasti paketlemesinde ozen vardi aldigima memnun oldum begendim herkese tavsiye ederim,0.9999616,0.99753785,0.99936193,0.9994661,0.9962871,0.99846196
+566,105748861,0,insan,ürün çok güzeldi sağlam bir paketleme ile ulaştı kesinlikle tavsiye ediyorum,0.4214196,0.07976353,0.0072248355,0.0013906764,0.018100988,0.0015104596
+566,105748861,1,gemini,"Bilekliklerin altın tonu çok şık duruyor, günlük kullanımda rengi hiç solmadı.",0.99998736,0.9994254,0.99983954,0.9999316,0.9985819,0.9995208
+588,326414599,0,insan,sağlam teslimat ve kaliteli bir kitap,0.0018638365,0.020970717,0.009755566,0.0009341145,0.0039070477,0.0053716893
+588,326414599,1,gemini,kenan hoca zaten iyi kitap da hizli geldi,0.9969422,0.9939055,0.9782106,0.92277205,0.9938095,0.9970101
+637,226159719,0,insan,Çok kaliteli geldi çok güzel duruyor,0.00018441089,0.000224383,0.036723793,0.00012294007,0.0005794529,0.0070142886
+637,226159719,1,cohere,Bu ceket tam istediğim gibi. Kesimi ve kumaşı mükemmel.,0.9998901,0.99659085,0.9992543,0.99991715,0.9984794,0.9996824
+640,103702,0,insan,çok güzel hiç tahriş yok batık yok kokusu da harika. kesinlikle evde olması gereken bir ürün,5.2699797e-05,0.00050980627,0.0024856536,0.0014415317,0.00029544404,0.00038110986
+640,103702,1,gemini,bacaklarim yumuşacık oldu hiç acitmiyor kayıp gidiyor valla cok begendim bittikce alirim bundan boyle,0.9997782,0.9609576,0.981077,0.9847984,0.9932278,0.9531105
+643,89234145,0,insan,Aşırı bol M beden almıstım,5.776391e-05,8.374538e-05,0.00085215253,9.669311e-05,0.00013872432,0.0016522022
+643,89234145,1,cohere,gömlek guzel ama kumaşı incecik duruyor,0.99983084,0.9357961,0.9785685,0.9993231,0.99917763,0.98849815
+645,73626453,0,insan,"Beklediğimden daha yumuşak, rahat, geniş lastikli. Tam istediğim GİBİ Teşekkürler. Bilseydim 2 paket alırdım",4.198635e-05,0.000106419015,0.0018078106,0.000100027755,0.0004320553,0.0053389417
+645,73626453,1,gemini,"Kargo iki günde elime ulaştı. Çoraplar yumuşacık fakat beklendiği kadar kalın değil, idare eder.",0.9999796,0.9967901,0.9998173,0.9996693,0.9978815,0.99863017
+662,103702,0,insan,Her zaman kullandığım bir ürün kayganlaştırcı başlıkları sayesinde çok rahat ve kolay bir alım sağlıyor uzun süre de kullanılıyor,0.010580397,0.0047891303,0.15269484,0.3178642,0.0092819035,0.32405543
+662,103702,1,cohere,bu ürünü çok beğendim cildimi yumuşacık bırakıyor jiletleri de kesiğe neden olmuyor uzun süre kullanışlı oluyor,0.99991703,0.48482227,0.97898906,0.9995472,0.9804571,0.99210197
+669,73626453,0,insan,"çorapları çok beğendim, yumuşacık ve kaliteli :)",0.85364467,0.2281682,0.9733805,0.96841365,0.8120882,0.96980417
+669,73626453,1,gemini,coraplar cok yumusak kargo da hemen geldi begenmistim,0.99996746,0.99865377,0.9972312,0.9994894,0.99766123,0.99907684
+675,75346453,0,insan,Fiyatına göre bir sürü toka gayet güzel bence teşekkürler,2.933419e-05,4.4488766e-05,0.0002727658,0.00011922487,0.00026019115,0.0006841475
+675,75346453,1,cohere,100 adet toka tam istediğim gibi. Kargo da hızlıydı. Memnun kaldım.,0.999951,0.9971614,0.9988765,0.9995789,0.99819165,0.99320203
+693,1152215,0,insan,Anneme hediye olarak aldım çok beğendi,3.5568155e-05,0.00020570908,0.0009776774,2.4606594e-05,0.00020880542,0.0001526651
+693,1152215,1,cohere,Ütü performansıyla beklentimi karşıladı. Kargo da hızlıydı.,0.9999516,0.9988784,0.9998903,0.9999063,0.9985697,0.99937904
+694,326414599,0,insan,Başlangıç seviyesi için güzel bir kitap,0.0018737805,0.002566414,0.09176481,0.1598763,0.0015850367,0.39166257
+694,326414599,1,cohere,"kenan hocanin anlatimi cok akici ve anlasilir, begendim",0.99990165,0.99627113,0.9991523,0.9996853,0.9987393,0.9983052
+697,103702,0,insan,cok iyi aliyor ama jel barlari cabuk bitiyor fiyatida gercekten pahali 140 tlye almistim,0.9993311,0.44199044,0.2136739,0.9948761,0.6276627,0.8225174
+697,103702,1,gemini,birkac kullanimdan sonra basliktaki jel kismi erimege basladi bence daha uzun omurlu olabilirdi,0.9994862,0.97503304,0.99208164,0.99812394,0.9912395,0.9951604
+699,103702,0,insan,Yıllardır kullandığım gillette venus aşırı iyi pürüzsüz ve asla can acıtmıyor,0.023179796,0.011780902,0.0999683,0.795214,0.45985305,0.29892963
+699,103702,1,gemini,"Kargo çok hızlı geldi, tıraş bıçağı cildimi asla tahriş etmiyor. Çok memnun kaldım.",0.9999831,0.9987619,0.99980277,0.9997825,0.99852103,0.9993693
+701,444770884,0,insan,Efsanee aşk yaşıyorum çok güzel geldi teşekkür ederim 🙏🏻,4.5913494e-05,0.000119665994,0.0006218238,2.8596645e-05,0.00028756438,8.6019754e-05
+701,444770884,1,gemini,canta cok guzel her seyle kombinliyorum bayildim,0.99993646,0.988245,0.99815255,0.9952903,0.995693,0.99808335
+710,260033,0,insan,ürün guzel cekim gücü super tavsiye ederim,0.09206785,0.015505,0.022472352,0.0020741227,0.23734733,0.5882278
+710,260033,1,gemini,ev supurmek cok kolaylasti boyle guzel cekiyor begendim,0.9999474,0.9897013,0.9976615,0.9993789,0.99861705,0.997531
+731,119174827,0,insan,Görseldeki ürünün aynısı ve sorunsuz geldi.Fiyat performans ürünü... beğendim,4.783869e-05,0.00011303264,0.0020857358,9.164689e-05,0.0010210722,0.001439193
+731,119174827,1,cohere,gozluk cok guzel oturdu yuzume kalite hissi veriyor begendim,0.99997056,0.99760807,0.999683,0.9998702,0.99893683,0.99875903
+736,444770884,0,insan,derisi kaliteli güzel bir çanta,0.0005532161,0.0066709816,0.010359871,0.0052618454,0.0007239294,0.015218292
+736,444770884,1,gemini,"Çok şık, günlük kullanım için ideal.",0.9998871,0.97358805,0.9952726,0.9993759,0.9968304,0.9990896
+743,164607327,0,insan,Ürün çok ince çok kalın bişiy beklemeyin ama çok hoş ve güzel göründüğünden dağa güzel hemde ben bayıldım 👌👌👌herkeze de tabsiye ederim tam mevsimlik bi,2.0135589e-05,4.9286817e-05,0.00017957042,3.9204348e-05,0.00040779525,0.00016072839
+743,164607327,1,cohere,"çilekli deseni çok şirin duruyor çok beğendim kumaşı yumuşacık ve rahat, dugmeleri de kaliteli duruyor bu fiyata çok iyi bir ürün bence pişman olmazsınız",0.999879,0.9290039,0.9856916,0.99976164,0.9546332,0.9935861
+750,326414599,0,insan,Sağolun güzel ve sağlam paketlenmiş. Güzel kitap 💌,6.657061e-05,7.162649e-05,0.00017323052,2.8273551e-05,7.241865e-05,0.0001055982
+750,326414599,1,gemini,"Kenan Hoca anlatımıyla kitap kusursuz olmuş, kargo da hızlıydı.",0.9997626,0.99896944,0.9997608,0.99985874,0.9991454,0.9995846
+752,1152215,0,insan,güzel ürün beyendim hemen yıkadım çekme filan olmadı tavsiye ederim,0.00011331841,0.0010426363,0.0032744277,0.00010927221,0.0013333955,0.00025409364
+752,1152215,1,gemini,"Ütü tabanı su akıtıyor, kıyafetlerimin hepsini mahvetti. Hiç memnun kalmadım.",0.9999585,0.99340445,0.99872893,0.9998286,0.99477345,0.9922632
+782,89234145,0,insan,tam beden alınmalı güzel ürün salaş duruyor,0.00023670815,0.00026633867,0.001350479,9.8744364e-05,0.0009323725,0.00067149376
+782,89234145,1,gemini,"Kumaşı çok yumuşak, tam istediğim gibi salaş durdu.",0.999974,0.9991235,0.9998529,0.9999162,0.9987764,0.9997069
+798,103702,0,insan,Sürekli kullanıyorum jel bariyeri sayesinde hiç tahriş etmiyor ve normal jiletlere göre bence daha uzun ömürlü,0.014186817,0.009967855,0.27936363,0.8992881,0.007819266,0.4436048
+798,103702,1,cohere,Jiletin cilde teması çok yumuşak ve rahat. Kargo da hızlıydı. Kesinlikle yeniden satın alırım.,0.99996054,0.99208635,0.99985826,0.999908,0.9983985,0.9991153
+803,104198178,0,insan,yeğenime hediye aldım çok beğendi 1.sınıf,8.608591e-05,0.00056119036,0.0007965003,9.179261e-05,0.0007691398,0.00025554482
+803,104198178,1,cohere,"Çocuğumun matematik becerilerini geliştiren, eğlenceli bir araç.",0.9998988,0.98957354,0.99538225,0.99970764,0.9948171,0.99870074
+832,260033,0,insan,çok guzel çekiyor gonul rahatlığıyla alabilirsiniz,0.00038408313,0.0002530924,0.005524895,0.000288047,0.0003479123,0.06161713
+832,260033,1,cohere,süper bir ürün çok beğendim hafifliği ve emiş gücü gayet iyi,0.061807793,0.0045725503,0.02401444,0.24454106,0.001870742,0.062863976
+853,326414599,0,insan,kız kardeşime aldık gayet iyiydi,0.00016653507,0.00029616203,0.00078499655,6.0209117e-05,0.00023291746,0.000103242804
+853,326414599,1,gemini,kenan hoca ile geometri cok kolaylasti begendim,0.9998776,0.99864274,0.9995567,0.99970406,0.9986493,0.9992454
+863,260033,0,insan,Çekim gücü gayet iyi. Memnun kaldık. Teşekkürler.,0.70650226,0.01933929,0.78679895,0.012156322,0.38843897,0.0661242
+863,260033,1,gemini,"Çekim gücü gayet güçlü, ev temizliği çok kolaylaştı.",0.99996257,0.99900275,0.9997446,0.9998548,0.99811447,0.99961424
+892,226159719,0,insan,Güzel alınabilir Ankara'nın yaz havasında giyilebilecek hafif rahat bir ceket tam bedeninizi alabilirsiniz 👍👍😊😊,0.00017206089,0.0005983961,0.0030283749,0.00033779323,0.0005631439,0.0012492976
+892,226159719,1,cohere,"Cizgili ceket, bekledigimden daha kaliteli ve kullanisli. Kolay kombinleniyor, rahat ve sade bir tasarim. Memnun kaldim.",0.9999517,0.99903655,0.9998305,0.9998616,0.99847466,0.99977
+908,75346453,0,insan,Ürün gayet güzel ve fiyat da çok uygun.,0.44377765,0.48302457,0.009143738,0.0017521423,0.06418937,0.030139606
+908,75346453,1,cohere,"Siyah lastik tokalar, kaliteli ve kullanışlı. Saçı iyi tutuyor.",0.99982834,0.99869424,0.99982303,0.9999039,0.99769586,0.9997166
+920,105748861,0,insan,Çok beğendim güzel paketlemişti teşekkür ederim,3.8878912e-05,4.1772964e-05,0.00067535543,1.8341407e-05,4.163095e-05,6.150931e-05
+920,105748861,1,gemini,cok guzel bileklikler rengi hic solmadi bayildim,0.9999379,0.9752989,0.99436164,0.99949014,0.9958395,0.9954307
+925,89234145,0,insan,Herkesin dolabında olması gereken kurtarıcı bir parça,0.00035369373,0.00057000376,0.008919929,0.000685443,0.00052017055,0.019082742
+925,89234145,1,gemini,kumasini cok begendim tam istedigim gibi oversize durdu,0.99996173,0.9692322,0.9995505,0.9995436,0.99816376,0.9979437
+951,85437,0,insan,arkadaşımın tavsiyesiyle aldım ikimize o zaten kullanıyordu aynı göründüğü gibi indirimde güzel urun,2.8302658e-05,0.00039025757,0.00037582853,2.3873166e-05,0.00020217436,0.00012495375
+951,85437,1,cohere,Ürün beklentilerimi karşıladı. Etkisini hemen gördüm. Kargo da hızlıydı. Paketleme de özenliydi.,0.9999479,0.998004,0.9996879,0.9996264,0.9997662,0.996784
+959,119231625,0,insan,güzel annemin merakı var diye hediye almştm gayet iyi,5.7133682e-05,0.00046527182,0.0008871115,4.1471932e-05,0.0003758321,7.037014e-05
+959,119231625,1,gemini,Kartlar biraz ince ama rehber kitap işimi görüyor.,0.9999262,0.9969001,0.9995104,0.99989605,0.99831045,0.99954575
+966,89234145,0,insan,Çok bol geldi. İade ettim.,0.00018979686,0.00018619132,0.0036407406,0.00038861926,0.0014005543,0.010573108
+966,89234145,1,cohere,Ürün beklediğimden ince geldi. Kargo biraz gecikti.,0.99895954,0.9437773,0.9756159,0.84680545,0.9994937,0.99709904
+979,339026710,0,insan,çok iyi kesinlikle alın diyorum,6.904489e-05,4.3855067e-05,0.00058875355,5.4974924e-05,5.1433242e-05,0.00040998467
+979,339026710,1,cohere,"Rengi, baskısı, kumaşı ve kesimiyle harika bir sweatshirt.",0.9998568,0.86378175,0.97070056,0.9927637,0.9822091,0.9882762
+1006,885411010,0,insan,Çok güzel hiç çıkarmıyorum erkek arkadaşımın hediyesi,8.7961955e-05,8.653694e-05,0.0009297534,2.8824223e-05,7.148115e-05,9.2385e-05
+1006,885411010,1,cohere,"bileklik gercekten cok şık duruyor, ben ve cevremi begendik",0.9999639,0.998075,0.99938107,0.9988757,0.9979607,0.9883605
+1010,260033,0,insan,iki yıl önce kendime almıştım şimdi eltime ve kayınvalideme aldık performans güzel,4.4788874e-05,0.00047856156,0.00037798478,2.590209e-05,0.00017905956,8.641579e-05
+1010,260033,1,cohere,Ürünü çok beğendim. Toz torbasız olması çok pratik. Emiş gücü de oldukça iyi. Kablosuz olması da büyük avantaj.,0.99993944,0.9919016,0.9859563,0.99976414,0.99798006,0.99866927
+1034,212139664,0,insan,Severek kullanıyorum gönül rahatlığıyla alabilirsiniz,8.2293824e-05,0.00016345567,0.0017916808,4.086795e-05,0.00014293744,0.0004261989
+1034,212139664,1,gemini,"Çok sağlam, saçımı gün boyu tutuyor.",0.999676,0.9713959,0.97805333,0.99985766,0.9933995,0.9971482
+1035,119231625,0,insan,Özenle paketlenmişti ürün kaliteli harikaa😻 Satıcı çok ilgiliydi güvenle tercih edebilirsiniz 🌸💜,0.0001992103,0.00072707585,0.008874306,0.00028517024,0.0031156247,0.020712625
+1035,119231625,1,cohere,bekledigimden guzel cikti hizli geldi kutuda yollanmis saglam elle baglanmis thankss,0.9994554,0.9815196,0.9861988,0.9827345,0.98275936,0.9954412
+1036,1152215,0,insan,annem için aldık güzel memnun kullaniyor,6.516113e-05,0.0005375794,0.0008494617,3.0011455e-05,0.00016733955,0.00023087449
+1036,1152215,1,gemini,utu cok guzel isini iyi yapiyor begendim,0.9999671,0.9941672,0.9995396,0.99957806,0.99846613,0.9974905
+1045,260033,0,insan,aldık alalı büyük süpürge kullanmamaya başladık çekiş gücü mükemmel ve yormuyor pratik,0.98995286,0.44642237,0.38028175,0.88821954,0.39210555,0.16476366
+1045,260033,1,gemini,urun gercekten cok iyi cekis gucu evdeki butun tozları topluyor begendim,0.9999523,0.9977144,0.9977756,0.99714905,0.9981111,0.9970681
+1053,6427232,0,insan,"bayıldım bayıldım harikaaaa , ciltte çok tok duruyor aradığım güneş kremi cideen alın aldırın",0.00034195877,0.0006204498,0.0019701417,0.00016473573,0.0007970675,0.00019741172
+1053,6427232,1,gemini,kargo iki gunde geldi krem cildime cok guzel pembe bir canlilik verdi begendim,0.9999585,0.98469293,0.996725,0.99937755,0.9969989,0.9986565
+1086,103702,0,insan,ilk defa kullandım kullanışı biraz zorladı sanki ama ucuz jiletlere göre daha yumusak yaptı,0.24352239,0.020760803,0.13809356,0.3897985,0.027529707,0.051308066
+1086,103702,1,cohere,ürün elime gayet hizli ulaştı ancak ambalaj biraz daha özenli olabilirdi. bikac kullanimda derimi tahris etti.,0.99991095,0.9912443,0.9797015,0.9571279,0.9912341,0.99449676
+1093,365743311,0,insan,Ürün kaliteli. 2 yaşındaki oğlumun dikkatini çekti severek yapıyoruz etkinlikleri.,0.0013171559,0.00026040358,0.017405936,0.036525156,0.012538442,0.14024347
+1093,365743311,1,gemini,İçerisindeki etkinlikler sayesinde çocuğumun odaklanma süresi çok arttı.,0.9999602,0.9969338,0.998418,0.9997956,0.99717283,0.9991541
+1094,119174827,0,insan,Arkadaşımda gördüm aldım iyiki almışım,2.9261742e-05,7.062902e-05,0.00080792926,2.5085898e-05,0.000120870274,0.00038147008
+1094,119174827,1,cohere,modalucci güneş gözlüğüm çok şık ve rahat.,0.9999789,0.9990227,0.9998522,0.99982077,0.99826366,0.9991873
+1103,73626453,0,insan,"bayılıyorum bu çoraplara.kendime almıştım ,birde arkadaşıma sipariş ettim . sıcacık tutuyor",9.691984e-05,0.00070253416,0.0031744873,8.298081e-05,0.00074470736,0.00017804826
+1103,73626453,1,gemini,ayaklarimi acayip sicak tuttu dokusu da cok yumusak cok begendim,0.99996734,0.9970034,0.9996898,0.9999287,0.9988663,0.9986337
+1114,89234145,0,insan,Her rengini aldım kalıbı duruşu çok güzel,3.016258e-05,5.5495013e-05,0.0008363397,0.0005942406,0.00077281654,0.0010285793
+1114,89234145,1,gemini,kumas biraz sert ama durusu fena sayilmaz idare eder,0.9999615,0.9975883,0.9993185,0.99991274,0.99761057,0.9991334
+1132,85437,0,insan,Kasım indirimlerinde aldım çok uyguna geldi yaza doğru kullanıcam stok için aldım,7.841793e-05,0.0015003389,0.00088621175,4.3859753e-05,0.0017981045,0.000838511
+1132,85437,1,cohere,urun cok kaliteli ve gercekten isini goruyor kokusu da guzel çok memnun kaldim begendim,0.999959,0.99768734,0.9977762,0.9984799,0.9982181,0.9986356
+1154,260033,0,insan,çekim gücü çok kuvvetli herkese oneririm,0.0020070549,0.006918739,0.015499775,0.021762403,0.0027891104,0.0009846808
+1154,260033,1,cohere,süper çekiyor sessiz bi ürün temizliği kolay,0.03268769,0.0008643475,0.013365614,0.0028925943,0.0010768129,0.041492518
+1163,260033,0,insan,canim süpürgemmm iyiki iyiki almışım cekim gücü inanilmaz yüksek ic hazbe temizligi cok pratik indirime düşünce birtane daha almayi düşünüyorum,0.16921063,0.015983509,0.0054510864,0.046664145,0.014547605,0.0033574624
+1163,260033,1,gemini,"Evin her köşesini anında tertemiz yapıyor. Kablosunun uzunluğu işimi inanılmaz kolaylaştırdı, özellikle halılardaki performansı beni benden aldı.",0.9999664,0.99897015,0.999466,0.9999106,0.9987515,0.9993457
+1166,75346453,0,insan,"Çok kullanışlı,sağlam,saçı tutuşu çok iyi,aldığımdan beri sadece bu tokaları takıyorum.Saçımı her gün topladığım için, çok ihtiyacım oluyor.Ayrıca kalitesi",0.41000378,0.03549129,0.06615864,0.8196246,0.03406595,0.47079983
+1166,75346453,1,gemini,saclarim cok gur oldugu icin diger tokalar hemen kopuyodu bu setin lastikleri baya saglam cikti gun boyu toplu duruyo kafami da acitmiyo gayet begendim,0.99994075,0.9993057,0.9999107,0.99995446,0.9990243,0.9995559
+1181,190898590,0,insan,Yağlı ve akneli cilt için inanılmaz bir temizleyici @1peklife sayesinde keşfettim ve bayıldımmmm düşünmeden alın pırıl pırıl olur cildiniz 🤩,0.0001588192,0.0009304725,0.0019859502,0.00036025434,0.00106827,0.001007012
+1181,190898590,1,gemini,"Karma ciltliyim, yüzümü kurutmadan tertemiz yapıyor. Düzenli kullanımda sivilce oluşumunu azalttı ve cildime ferahlık kazandırdı.",0.99988127,0.9964227,0.9970759,0.99969816,0.9959351,0.99739456
+1188,89369937,0,insan,Dünyanın en kullanışlı bebek organizyano bayıldımmmm,0.00018833144,0.0013722603,0.0020905093,0.0009034124,0.0074763657,0.03852186
+1188,89369937,1,cohere,"çok memnun kaldım paketleme de çok özenliydi, teşekkürler",0.007520027,0.03241687,0.18876772,0.0029691572,0.009056705,0.031940635
+1190,1152215,0,insan,çeyizim için aldım denedim çok iyi,9.2848844e-05,0.0006639605,0.0013042471,6.0500803e-05,0.001186908,0.0006120647
+1190,1152215,1,cohere,"Arzum utu, seramik tabanı ve güçlü buharı ile ütü yapmayı kolaylaştırıyor.",0.9999038,0.9979382,0.99911255,0.9997527,0.9981018,0.9995617
+1194,6480729,0,insan,Ürün hasarsız Bi şekilde elime ulaştı. Çalışmayan bir yeri yok güzel paketleme hızı da süper🤤,5.1906907e-05,0.000826636,0.009504172,0.00017876271,0.0009838237,0.0020495902
+1194,6480729,1,gemini,kirmizi rengi mutfagima cok yakisti bugun denedim motor gucu de gayet iyi hizli geldi,0.99995494,0.9971257,0.99936074,0.9998969,0.99898165,0.9987037
+1197,444770884,0,insan,"Harika bir ürün klasik bir çanta gibi görünse de o kadar farklı bir duruşu var ki farkı belli oluyor, kalitesi de oldukça güzel biraz ufak bunu göz önünde",0.00037839473,0.00057639356,0.0045377943,0.003100219,0.0012421464,0.027958574
+1197,444770884,1,gemini,"Madamra siyah çantam beklediğimden çok daha hızlı elime ulaştı. Kargo kutusu sağlamdı, en ufak bir ezilme bile yoktu. Derisinin kalitesi ve tokası şık duruyor, günlük kullanım için ideal.",0.9999796,0.9988532,0.9996774,0.99985874,0.99919075,0.9996636
+1200,365743311,0,insan,bebeğim için aldik içeriği cok guzel . alinmali mutlaka,0.001581062,0.0026332128,0.0042156037,0.005535256,0.0021556055,0.003942279
+1200,365743311,1,cohere,Çocuğumla keyifle yapıyoruz. Kargo da hızlıydı. Alınası bir set.,0.99995804,0.99284476,0.99947363,0.99970764,0.9936733,0.99829215
+1202,89234145,0,insan,İnce bir ürün ama yazın kullanılır. Kışın da kazaklarla kombinlenir. Siyahı kadar kaliteli bulmadım.,0.16189899,0.0067168847,0.015988713,0.09754432,0.42340592,0.17954363
+1202,89234145,1,cohere,"gömleğin rengi fena değil ama kumaşı biraz ince, kullanışlı fakat fiyatı biraz pahalı bence",0.99930036,0.93898404,0.96572435,0.99965036,0.970696,0.9638
+1212,6480729,0,insan,sorunsuz elime ulaştı indirimden aldım,0.00035092534,0.0011172368,0.002536408,2.7793896e-05,0.0008254053,0.0003715637
+1212,6480729,1,cohere,ürün çok iyi paketlenmişti elime ulaştı teşekkürler,9.306016e-05,0.0031410095,0.0020100228,6.0128907e-05,0.03402699,0.0008668065
+1214,105748861,0,insan,Ürünler çok güzel kızımı aldım gayet kaliteli,2.087058e-05,0.00010020475,0.0006956221,2.7164104e-05,0.001781221,0.00010074378
+1214,105748861,1,cohere,"Bileklikler çok şık, renk atması yok. Kalitesi yüksek.",0.9999751,0.99767584,0.99984884,0.9999106,0.99786466,0.99878806
+1215,89369937,0,insan,Dikişleri kalitesi gayet güzel paketlemesi de şıktı tavsiye ederim :),0.0016227493,0.017823603,0.69872725,0.85873467,0.02339201,0.63172835
+1215,89369937,1,gemini,melis modeli cok begendim kargoda hizliydi geldi hemen,0.99951804,0.9970963,0.9987612,0.9982303,0.99794704,0.9966696
+1222,190898590,0,insan,Boyutları büyük çok güzel kullandım ben beğendim . Yanında hediye kutu da yollamışlar 💚Çoook teşekkür ederim 🤩,2.1692598e-05,3.6518326e-05,0.00025348293,1.9390536e-05,9.1446986e-05,3.234716e-05
+1222,190898590,1,cohere,"Cildi derinlemesine temizliyor ve ferahlatıyor. Yağlı ciltler için ideal, sivilce oluşumunu engelliyor. Kokusu çok hoş, cildimde pürüzsüzlük hissi bırakıyor.",0.99995255,0.99822026,0.9988709,0.9999212,0.99873024,0.9994273
+1231,119231625,0,insan,Güzel renkleri canlı sorunsuz geldi,5.3175037e-05,0.00012408792,0.0022433705,0.00012241505,0.00016566113,0.023413386
+1231,119231625,1,gemini,kartlar cok guzel oval kesimi baslangic icin ideal,0.9999602,0.992062,0.9991937,0.9999043,0.9984302,0.9995807
+1233,368918634,0,insan,Ürünüm teslim aldım görseldekinin birebir aynısı gönül rahatlığıyla alabilirsiniz,1.6721695e-05,0.0001492569,0.0012857255,5.3265627e-05,0.00081274763,0.00051031023
+1233,368918634,1,cohere,coraplar cok hosuma gitti renkleri aynen fotograflardaki gibi kargoda hizliydi,0.9999666,0.9979201,0.9997683,0.99991,0.9989304,0.9991431
+1236,119231625,0,insan,idare eder kartları kalın değil biraz ince kargo sorunsuz geldi dün sipariş ettik bugün elindeydi,0.86273396,0.02398194,0.006852709,0.004799932,0.012595253,0.014853549
+1236,119231625,1,cohere,"Kartlar güzel fakat rehber kitap biraz yüzeysel. Kargo süresi uzun, paketleme idare eder.",0.99994695,0.9957426,0.9993337,0.99990463,0.9979448,0.99823284
+1243,260033,0,insan,"gucu cok guzel, bir tek sorun var, oda halilara biraz zorlaniyor, ama gene guzel. gunluk kulaniyorum bebek oldun icin. memnunum. 3 ay gecti hic sikinti olmadi",0.8441554,0.6740936,0.92011386,0.96855843,0.5717665,0.92080307
+1243,260033,1,gemini,Kırmızı rengi mutfağıma çok yakıştı. Kablosunun uzunluğu bütün salonu tek prizle temizlememe yetiyor. Toz haznesini boşaltmak ise oldukça pratik. Süpürgenin çekiş gücü beklentimi fazlasıyla karşıladı.,0.9999846,0.9984257,0.99847955,0.9999031,0.998782,0.99962676
+1256,326414599,0,insan,Fiyatı biraz yüksek olabilir ama bence adam akıllı çalışacaksanız değer kargolama çok iyi kitap sapasağlam geldi,0.0009165591,0.003697217,0.0014110684,0.006777415,0.02213353,0.006393787
+1256,326414599,1,cohere,geometri dersini bu videolarla daha iyi anladım kenan kara anlatımı çok sade ve akıcı hiç sıkılmadan izledim,0.99945384,0.9844172,0.9848829,0.9996228,0.9924819,0.9979621
+1271,6427232,0,insan,Çok çok beğendiğim bir güneş kremi sayesinde bir yıldır fondöten sürmeyi bıraktık yüzümü temizleyip güneş kremi sürünce Işıl Işıl bebek gibi yapıyor bayılıyorum,4.277177e-05,0.0017861488,0.007494234,0.00072289637,0.003429115,0.011027161
+1271,6427232,1,gemini,ilk defa denedim ama boyle guzel bi pembe ton veren bi gunes kremi gormedim yuzumu hic agartmadi boyle saglikli parliyo simdiye kadar neden almamisim bittikce alirim,0.99936396,0.60681933,0.9572259,0.9974788,0.99243104,0.97884196
+1281,89234145,0,insan,fiyatı çok uygun. ama biraz ince. salaş bir gömlek. normal dik yaka beyaz gömlekler gibi değil. yakasi daha ince ve kısa. kalıbı da bol. ama ben tam beden,0.012519018,0.036691826,0.0071189106,0.021680549,0.029514894,0.14767839
+1281,89234145,1,gemini,Gömleğin kumaşı biraz iç gösteriyor ama kesimi ve duruşu fena değil. Kargo süreci sorunsuz ilerledi ve kutu kapıma kadar sağlam geldi. Günlük kullanım için idare eder bir parça.,0.99998343,0.99770665,0.9978163,0.9999056,0.99873763,0.9994604
+1288,73626453,0,insan,çok güzel geldi beğenerek sipariş verdim,5.606321e-05,0.00015379759,0.0013025356,2.7087379e-05,0.00011835471,9.3410636e-05
+1288,73626453,1,gemini,"Ayakları sıcak tutuyor, dokusu aşırı yumuşak.",0.99993,0.9983405,0.99976677,0.999897,0.99800116,0.9989237
+1299,164607327,0,insan,Çok güzel hızlı geldi kumaşı ne ince ne kalın bu fiyata göre çok iyi kumaşı çeyizim için aldım sizde alın,5.781671e-05,0.00023988781,0.00032665124,0.00018183667,0.0003601925,0.00069293246
+1299,164607327,1,cohere,"Çilekli pijama takım çok sevimli, kumaşı da yumuşacık. Kargo hızlı geldi, paketleme özenliydi. Beden olarak da tam uydu, rahat ve şık.",0.9999577,0.9995938,0.9997991,0.99994135,0.99926835,0.99943036
+1311,73626453,0,insan,Çok minnoşlar kombinlerime çok uyumlu oldular ayrıca ayaklarım üşümüyor,0.011969706,0.13247204,0.12043223,0.96193844,0.92477906,0.71840405
+1311,73626453,1,gemini,coraplar cok yumusak kargo da hizli geldi tesekkurler,0.999972,0.99925965,0.9994454,0.9998956,0.9983094,0.99813867
+1316,190898590,0,insan,İndirimdeyken aldım denedim cildi güzel temizliyor ve kurutmuyor ben memnun kaldım tavsiye ederim,0.00014641133,0.0005782441,0.005564336,0.0009175044,0.0010728453,0.0005992646
+1316,190898590,1,cohere,cok memnun kaldim cildimi yumusatti ve temizledi kokusu da guzel gunluk bakim icin ideal,0.99996316,0.9971794,0.9988331,0.99983954,0.9978809,0.9992249
+1334,94542562,0,insan,Hep kullandığım bir parfümdü zaten indirimden yine stokladım,8.960479e-05,0.0006262044,0.0027262943,0.00013529019,0.00058185845,0.043095794
+1334,94542562,1,gemini,Girdiğim her ortamda kokum hemen fark ediliyor. Kalıcılığı muazzam.,0.99987817,0.99017453,0.99870753,0.9991623,0.99756014,0.99879766
+1358,339026710,0,insan,fiyatına göre çok güzel rahatlıkla alınabilir salaş sevenler 1 numara büyük alabilir,4.3971486e-05,0.00041547435,0.0008086012,5.858361e-05,0.00015515168,0.0002610041
+1358,339026710,1,cohere,"sweatshirt kumas kalitesi beklediğimden iyi çıktı beden olarak tam oldu, rahat ve sicak tutuyor",0.9999387,0.99896157,0.9993874,0.99986196,0.9994259,0.99956304
+1373,89234145,0,insan,Kurtarıcı bir parça ve hoş,7.1246635e-05,0.0003228776,0.00064202433,7.720852e-05,0.00017605266,0.0009871856
+1373,89234145,1,gemini,"Kumaşı çok yumuşak, tam istediğim gibi oversize.",0.99991536,0.995327,0.99964046,0.99958545,0.9972102,0.9994809
+1380,365743311,0,insan,3 yaş oğlum için aldım ; sapasağlam geldi ge muhteşem bir ürün .,0.00054849277,0.0002248023,0.0012933346,0.00014111002,0.00053457054,0.0023727946
+1380,365743311,1,gemini,"Kargo çok hızlı geldi, setin içeriğini oğlum hemen oynamaya başladı.",0.9999789,0.99721223,0.9995455,0.99842393,0.99845135,0.9992931
+1382,75346453,0,insan,çok güzel ilk başta biraz sert ama iki kullanmadan sonra yumusuyor,0.00038050505,0.001709381,0.009562587,0.00042156564,0.00029117317,0.003677593
+1382,75346453,1,cohere,siyah tokalar kullanışlı çıktı yeterince esnek bu fiyata iyi almak lazım,0.9720723,0.77751887,0.57111686,0.86912906,0.48022225,0.79104996
+1383,89369937,0,insan,Hediye olarak aldım çok beğenildi,2.8648836e-05,0.00013331839,0.0009691802,1.5696134e-05,0.00019550446,0.00019560514
+1383,89369937,1,gemini,"Kargo hızlı geldi, çanta çok kullanışlı.",0.9999727,0.9974744,0.9998481,0.99945754,0.9998342,0.99936956
+1391,1152215,0,insan,çok güzel bir ürün herkese tavsiye ederim çeyizim için aldım denedim sorunu hiç yok,8.432653e-05,0.00017576804,0.0007941631,0.00011795327,0.00032043754,0.00026864238
+1391,1152215,1,cohere,Arzum Olivya ütü seramik tabanı ve güçlü buharıyla ütü yapmayı kolaylaştırdı. Dikey buhar özelliği de çok pratik.,0.99984014,0.9989888,0.99927825,0.99986887,0.9988206,0.999607
+1393,119231625,0,insan,çok beğendim teşekkür ederim ve minik ayraç hediyeleriniz için de teşekkür ederim elinize emeğinize sağlık 💖,2.0960335e-05,5.753203e-05,0.0003493683,1.9096293e-05,0.00011905309,6.271797e-05
+1393,119231625,1,cohere,Kartların kalitesi ve tasarımları çok etkileyici. Rehber kitap da oldukça faydalı. Tarota ilgi duyanlar için mükemmel bir set.,0.9999738,0.99576074,0.9985507,0.99991095,0.99798715,0.9998053
+1396,119231625,0,insan,"Fiyat uygun, kartların kalitesi harika",0.00014327693,0.0010126723,0.0039703446,0.00088108587,0.0036698529,0.024013108
+1396,119231625,1,gemini,kartlari cok begendim rehber kitabi da anlasilir,0.99993527,0.99252653,0.9966016,0.99973816,0.9978071,0.9976417
+1400,75346453,0,insan,Çok güzeller renkleri harika ve şirin,5.3515363e-05,0.000101266196,0.00067332527,0.000289192,0.0001100755,0.0007185027
+1400,75346453,1,cohere,"Siyah lastik tokalar işlevsel, ama daha dayanıklı olabilirdi.",0.9999081,0.997761,0.999716,0.9997317,0.99696654,0.999433
+1412,368918634,0,insan,güzel paketlenmişti bu fiyata çok çok iyi bence 2 paket aldım,3.7867576e-05,8.024541e-05,0.000294949,3.4338726e-05,0.00012550471,5.9628357e-05
+1412,368918634,1,cohere,"renkleri guzel cikti ama biraz daha kalin olabilirdi, genel olarak memnunum, kullanışlı ve rahat",0.99941814,0.9744281,0.9937921,0.9963295,0.98676413,0.9967013
+1419,89369937,0,insan,aşırı yumuşak çok şık bir ürün çok da kullanışlı gözüküyor,0.015161839,0.008000417,0.50766116,0.021969087,0.01556434,0.8843705
+1419,89369937,1,cohere,"Hamur anne bebek bakım çantası çok kullanışlı. Kargo hızlıydı, ürün kaliteli. Tasarımı da çok şık.",0.9999652,0.99829954,0.9999106,0.99994767,0.9987531,0.9993093
+1430,365743311,0,insan,Kızım 19 aylık biraz erken olmuş galiba bizim için ama içeriği çok beğendim ara ara deniyorum kargo da çok hızlı geldi tavsiye ederim,0.2833686,0.009433019,0.014465278,0.032961786,0.073384404,0.18330005
+1430,365743311,1,cohere,kızım için almıştım 2 yaş dikkat setini çok sevdik ikimiz de içerik çok renkli ve eğlenceli aynı zamanda öğretici de oluyor ben beğendim,0.9882549,0.37420598,0.029226674,0.827681,0.033193983,0.67133427
+1446,75346453,0,insan,Çocuklar için gayet iyi ve sağlam,0.00014783931,0.00028503948,0.001492192,0.0016247791,0.00019266753,0.032205198
+1446,75346453,1,gemini,lastikler kopuyor bazen ama iş görüyor işte,0.004400417,0.36532828,0.61005545,0.8407282,0.14969689,0.4910423
+1448,339026710,0,insan,Bana baskı rengi görseldeki gibi gelmedi daha açık renklisi geldi. Aynısından sevgilime de aldım ona koyu renklisi geldi bana açık renklisi sinir oldum iade,0.00027139,0.00023251961,0.0010760818,0.00071567146,0.006446313,0.0029960247
+1448,339026710,1,gemini,"Görseldeki gibi durmuyor. Kumaşı çok sert ve rahatsız edici. İlk yıkamada rengi soldu, baskısı da çatladı. Kesinlikle beklentimi karşılamadı, pişman oldum.",0.9999504,0.99482673,0.99770206,0.99995136,0.9976763,0.9987852
+1472,6427232,0,insan,Çokkkkkk çooookkk güzel yapısı ışıltısı tenle uyumu harika,7.112824e-05,0.00035983368,0.0023772812,0.00022560536,0.00028973626,0.0006093108
+1472,6427232,1,cohere,Cildimde doğal bir parlaklık yarattı. Yağlı his bırakmıyor. Spf koruması da mükemmel.,0.99994767,0.9960098,0.9992478,0.9998826,0.99806815,0.99961483
+1476,123832512,0,insan,İndirimdeyken almıştım.. güzel faydalı bir ürün,1.16922e-05,8.215535e-05,0.000265792,1.9500278e-05,0.00020147371,0.0001347037
+1476,123832512,1,gemini,"Kargo hızlı geldi, etkinlikler çok eğlenceli.",0.9998441,0.9969901,0.9992557,0.99714667,0.9994868,0.9987594
+1485,226159719,0,insan,kalıbı tam paketlenmesi özenli fiyat performans urunu,0.012488729,0.1177777,0.03162252,0.031218234,0.13943958,0.20182563
+1485,226159719,1,cohere,Çizgili ceket çok şık. Kargo da hızlıydı. Memnun kaldım.,0.9999553,0.99902415,0.9998926,0.999895,0.99916005,0.9995871
+1491,85437,0,insan,yillardir kullaniyorum magazalarda 90 lira indirimden aldim cok iyi fiyat cok ise yariyor kurtarici lm oldu 👏👏,0.0057364656,0.050149705,0.015159405,0.0027376057,0.019664621,0.0693528
+1491,85437,1,gemini,urunu koltuk alti terlemesi icin aldim bayagi iyi cikti kargo da cok hizli geldi simdiye kadar basarili,0.99988306,0.99889475,0.9995431,0.9998976,0.9996051,0.9992392
+1500,119231625,0,insan,küçük hediyeler için teşekkür ederimm,3.1286534e-05,9.960362e-05,0.00048855843,3.4801447e-05,0.00010024575,0.00039250983
+1500,119231625,1,cohere,"Kartlar kaliteli, rehber kitap işimi gördü. Kargo hızlı.",0.99998033,0.998052,0.9993013,0.9999405,0.9993519,0.99935144

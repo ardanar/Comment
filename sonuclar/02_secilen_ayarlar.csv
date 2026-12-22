@@ -1,0 +1,7 @@
+surum,model,C,uslup_agirligi,egitim_cv_makro_f1
+ozgun,M1,10.0,-,0.9142
+ozgun,M2,10.0,0.1,0.9186
+ozgun,M5,1.0,-,0.7056
+normalize,M1,10.0,-,0.8927
+normalize,M2,10.0,0.1,0.8953
+normalize,M5,0.1,-,0.6054

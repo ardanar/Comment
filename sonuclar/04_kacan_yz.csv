@@ -1,0 +1,8 @@
+ornek_no,kategori,puan,uretici_aile,yz_olasiligi,kelime_sayisi,virgul_orani,noktalama_orani,buyuk_harf_orani,yorum_metni
+1212,Elektronik,5,cohere,0.0017,7,0.0,0.0,0.0,ürün çok iyi paketlenmişti elime ulaştı teşekkürler
+1154,Elektronik,5,cohere,0.0156,7,0.0,0.0,0.0,süper çekiyor sessiz bi ürün temizliği kolay
+832,Elektronik,5,cohere,0.0301,11,0.0,0.0,0.0,süper bir ürün çok beğendim hafifliği ve emiş gücü gayet iyi
+1188,Aksesuar,5,cohere,0.0762,8,0.0175,0.0175,0.0,"çok memnun kaldım paketleme de çok özenliydi, teşekkürler"
+1446,Aksesuar,3,gemini,0.3266,7,0.0,0.0,0.0,lastikler kopuyor bazen ama iş görüyor işte
+135,Elektronik,5,gpt,0.3525,6,0.0,0.0,0.0,çok sessiz çalışıyor kargoyla hızlı geldi
+1430,Kitap,5,cohere,0.4639,22,0.0,0.0,0.0,kızım için almıştım 2 yaş dikkat setini çok sevdik ikimiz de içerik çok renkli ve eğlenceli aynı zamanda öğretici de oluyor ben beğendim

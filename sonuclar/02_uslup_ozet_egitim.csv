@@ -1,0 +1,13 @@
+,ozgun_insan,ozgun_yz,normalize_insan,normalize_yz
+kelime_sayisi,11.1268,11.9547,11.1268,11.9547
+ort_kelime_uzunlugu,5.7688,5.7373,5.7688,5.7373
+cumle_basina_kelime,8.8086,9.2595,11.1268,11.9547
+tekil_kelime_orani,0.971,0.9839,0.9703,0.9838
+buyuk_harf_orani,0.0219,0.016,0.0,0.0
+noktalama_orani,0.0094,0.0182,0.0,0.0
+unlem_orani,0.0,0.0,0.0,0.0
+soru_orani,0.0,0.0,0.0,0.0
+virgul_orani,0.0014,0.0051,0.0,0.0
+rakam_orani,0.004,0.0008,0.0041,0.0008
+emoji_orani,0.002,0.0,0.0,0.0
+uzatilmis_kelime_orani,0.0026,0.0001,0.0026,0.0001

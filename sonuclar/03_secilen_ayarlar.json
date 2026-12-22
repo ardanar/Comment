@@ -1,0 +1,10 @@
+{
+  "M3": {
+    "ogrenme_orani": 3e-05,
+    "batch": 16
+  },
+  "M4": {
+    "ogrenme_orani": 5e-05,
+    "batch": 16
+  }
+}

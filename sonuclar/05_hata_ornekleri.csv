@@ -1,0 +1,29 @@
+ornek_no,kategori,puan,uretici_aile,etiket,yorum_metni,ort_yz_olasiligi,yanilan_tohum,kelime_sayisi,kucuk_harfle_basliyor,noktalama_yok,turkce_karakter_yok,kargo_paket_kalibi,hata_turu
+276,Kozmetik & Kişisel Bakım,5,insan,0,Kargo çok hızlıydı ve paketleme güzeldi asla zarar görmemişti.,0.9981,3,9,False,False,False,True,yanlis_alarm
+326,Kozmetik & Kişisel Bakım,4,insan,0,"Çok iyi bir güneş kremi yüzünüze renk geliyor,canlılık veriyor.",0.9747,3,10,False,False,False,False,yanlis_alarm
+1243,Elektronik,5,insan,0,"gucu cok guzel, bir tek sorun var, oda halilara biraz zorlaniyor, ama gene guzel. gunluk kulaniyorum bebek oldun icin. memnunum. 3 ay gecti hic sikinti olmadi",0.8128,3,25,True,False,True,False,yanlis_alarm
+669,Giyim,5,insan,0,"çorapları çok beğendim, yumuşacık ve kaliteli :)",0.6851,2,6,True,False,False,False,yanlis_alarm
+1045,Elektronik,5,insan,0,aldık alalı büyük süpürge kullanmamaya başladık çekiş gücü mükemmel ve yormuyor pratik,0.6056,1,12,True,True,False,False,yanlis_alarm
+697,Kozmetik & Kişisel Bakım,3,insan,0,cok iyi aliyor ama jel barlari cabuk bitiyor fiyatida gercekten pahali 140 tlye almistim,0.5517,1,13,True,True,True,False,yanlis_alarm
+863,Elektronik,5,insan,0,Çekim gücü gayet iyi. Memnun kaldık. Teşekkürler.,0.5042,2,7,False,False,False,False,yanlis_alarm
+6,Giyim,5,insan,0,Yüksek bel çok rahat ve kaliteli,0.4597,1,6,False,True,False,False,yanlis_alarm
+548,Elektronik,5,insan,0,guzel bn severk kullaniyrm hizli geldi,0.4581,2,6,True,True,True,False,yanlis_alarm
+9,Kozmetik & Kişisel Bakım,5,insan,0,"Terlemeyi ve ter kokusunu önlüyor. Sürekli stok yapıyorum, asla vazgeçemeyeceğim bir ürün oldu.",0.4101,1,13,False,False,False,False,yanlis_alarm
+388,Kitap,5,insan,0,"sorunlu gelen kartlari hemen temin ettiler, hediye ayraclar icin de cok tesekkurler",0.346,1,12,True,False,True,False,yanlis_alarm
+1236,Kitap,3,insan,0,idare eder kartları kalın değil biraz ince kargo sorunsuz geldi dün sipariş ettik bugün elindeydi,0.2979,1,15,True,True,False,True,yanlis_alarm
+113,Giyim,5,insan,0,L beden aldık oversize olması için Kargo hızlıydı ürün kaliteli sorunsuz geldi içi polarlı ama poları çok kalın değil iyi yıkadık o yüzden kırışık,0.2449,1,24,False,True,False,True,yanlis_alarm
+1215,Aksesuar,5,insan,0,Dikişleri kalitesi gayet güzel paketlemesi de şıktı tavsiye ederim :),0.2394,1,9,False,False,False,True,yanlis_alarm
+1419,Aksesuar,5,insan,0,aşırı yumuşak çok şık bir ürün çok da kullanışlı gözüküyor,0.1769,1,10,True,True,False,False,yanlis_alarm
+1212,Elektronik,5,cohere,1,ürün çok iyi paketlenmişti elime ulaştı teşekkürler,0.0017,3,7,True,True,False,True,kacan_yz
+1154,Elektronik,5,cohere,1,süper çekiyor sessiz bi ürün temizliği kolay,0.0156,3,7,True,True,False,False,kacan_yz
+832,Elektronik,5,cohere,1,süper bir ürün çok beğendim hafifliği ve emiş gücü gayet iyi,0.0301,3,11,True,True,False,False,kacan_yz
+1188,Aksesuar,5,cohere,1,"çok memnun kaldım paketleme de çok özenliydi, teşekkürler",0.0762,3,8,True,False,False,True,kacan_yz
+1446,Aksesuar,3,gemini,1,lastikler kopuyor bazen ama iş görüyor işte,0.3266,2,7,True,True,False,False,kacan_yz
+135,Elektronik,5,gpt,1,çok sessiz çalışıyor kargoyla hızlı geldi,0.3525,2,6,True,True,False,True,kacan_yz
+1430,Kitap,5,cohere,1,kızım için almıştım 2 yaş dikkat setini çok sevdik ikimiz de içerik çok renkli ve eğlenceli aynı zamanda öğretici de oluyor ben beğendim,0.4639,2,22,True,True,False,False,kacan_yz
+70,Aksesuar,5,cohere,1,ürün gayet şık ve kullanışlı renk atma yok,0.5247,2,8,True,True,False,False,kacan_yz
+361,Giyim,5,cohere,1,"ürün yumuşacık çok rahat beli sıkmıyor fiyatına göre gayet iyi bir alışveriş oldu, memnunum.",0.6027,2,14,True,False,False,False,kacan_yz
+276,Kozmetik & Kişisel Bakım,5,cohere,1,"ürün çok iyi paketlenmiş ve hızlı geldi, kaliteli bir jilet, memnun kaldım",0.6999,1,12,True,False,False,True,kacan_yz
+74,Aksesuar,5,gemini,1,"Çok sağlam, gün boyu saçımda kalıyor.",0.7026,1,6,False,False,False,False,kacan_yz
+202,Giyim,3,gemini,1,renkleri resimdeki gibi canlı duruyo ama kumaşı biraz ince geldi bana yazlık giyilir sanırım bi de lastikleri hafif sıkıyor,0.7774,1,19,True,True,False,False,kacan_yz
+662,Kozmetik & Kişisel Bakım,5,cohere,1,bu ürünü çok beğendim cildimi yumuşacık bırakıyor jiletleri de kesiğe neden olmuyor uzun süre kullanışlı oluyor,0.8212,1,16,True,True,False,False,kacan_yz

@@ -1,0 +1,8 @@
+# Sanal ortam ve önbellek
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Model ağırlıkları (her biri ~440 MB; GitHub 100 MB sınırını aşar)
+modeller/

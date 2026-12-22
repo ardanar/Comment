@@ -1,0 +1,13 @@
+dislanan,model,ayar
+cohere,M1,"{""lr__C"": 1}"
+cohere,M2,"{""lr__C"": 10, ""ozellik__transformer_weights"": {""kelime"": 1, ""karakter"": 1, ""uslup"": 0.1}}"
+cohere,M3,"{""ogrenme_orani"": 5e-05, ""batch"": 32}"
+cohere,M4,"{""ogrenme_orani"": 3e-05, ""batch"": 16}"
+gemini,M1,"{""lr__C"": 10}"
+gemini,M2,"{""lr__C"": 1, ""ozellik__transformer_weights"": {""kelime"": 1, ""karakter"": 1, ""uslup"": 0.1}}"
+gemini,M3,"{""ogrenme_orani"": 3e-05, ""batch"": 16}"
+gemini,M4,"{""ogrenme_orani"": 3e-05, ""batch"": 32}"
+gpt,M1,"{""lr__C"": 10}"
+gpt,M2,"{""lr__C"": 10, ""ozellik__transformer_weights"": {""kelime"": 1, ""karakter"": 1, ""uslup"": 0.1}}"
+gpt,M3,"{""ogrenme_orani"": 3e-05, ""batch"": 16}"
+gpt,M4,"{""ogrenme_orani"": 3e-05, ""batch"": 16}"

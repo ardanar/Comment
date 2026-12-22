@@ -1,0 +1,12 @@
+{
+  "model": "M3",
+  "aciklama": "M3 (3 tohumun olasılık ortalaması)",
+  "skorlar": {
+    "M1": 0.9286,
+    "M2": 0.9286,
+    "M3": 0.9504,
+    "M4": 0.9415
+  },
+  "toplam_yanlis_alarm": 7,
+  "toplam_kacan_yz": 7
+}

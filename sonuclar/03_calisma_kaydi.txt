@@ -1,0 +1,77 @@
+Cihaz: mps
+iç eğitim    : 1366 yorum, 121 ürün, YZ oranı=0.500
+iç doğrulama : 180 yorum, 22 ürün, YZ oranı=0.500
+doğrulama    : 336 yorum, 27 ürün, YZ oranı=0.500
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7188.58it/s]
+[arama] M3 lr=2e-05 batch=16: iç doğrulama makro F1=0.9667 (dönem 1, 123 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7426.78it/s]
+[arama] M3 lr=2e-05 batch=32: iç doğrulama makro F1=0.9778 (dönem 3, 151 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6277.58it/s]
+[arama] M3 lr=3e-05 batch=16: iç doğrulama makro F1=0.9833 (dönem 2, 176 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5692.25it/s]
+[arama] M3 lr=3e-05 batch=32: iç doğrulama makro F1=0.9833 (dönem 4, 147 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6032.53it/s]
+[arama] M3 lr=5e-05 batch=16: iç doğrulama makro F1=0.9778 (dönem 2, 172 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6404.06it/s]
+[arama] M3 lr=5e-05 batch=32: iç doğrulama makro F1=0.9833 (dönem 3, 145 sn)
+[arama] M3 için seçilen: {'ogrenme_orani': 3e-05, 'batch': 16}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6549.69it/s]
+[arama] M4 lr=2e-05 batch=16: iç doğrulama makro F1=0.9722 (dönem 4, 187 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6312.23it/s]
+[arama] M4 lr=2e-05 batch=32: iç doğrulama makro F1=0.9556 (dönem 3, 141 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5971.67it/s]
+[arama] M4 lr=3e-05 batch=16: iç doğrulama makro F1=0.9778 (dönem 3, 147 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6421.60it/s]
+[arama] M4 lr=3e-05 batch=32: iç doğrulama makro F1=0.9666 (dönem 3, 120 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5959.52it/s]
+[arama] M4 lr=5e-05 batch=16: iç doğrulama makro F1=0.9778 (dönem 2, 156 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6306.41it/s]
+[arama] M4 lr=5e-05 batch=32: iç doğrulama makro F1=0.9722 (dönem 3, 123 sn)
+[arama] M4 için seçilen: {'ogrenme_orani': 5e-05, 'batch': 16}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6289.50it/s]
+[final] M3 tohum=42: dönem 3 | doğrulama makro F1=0.9524 FPR=0.0595 (154 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6495.00it/s]
+[final] M3 tohum=123: dönem 2 | doğrulama makro F1=0.9613 FPR=0.0238 (160 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5911.36it/s]
+[final] M3 tohum=2026: dönem 2 | doğrulama makro F1=0.9375 FPR=0.0595 (159 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6505.38it/s]
+[final] M4 tohum=42: dönem 2 | doğrulama makro F1=0.9286 FPR=0.0833 (166 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 5748.08it/s]
+[final] M4 tohum=123: dönem 2 | doğrulama makro F1=0.9494 FPR=0.0536 (167 sn)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 6028.13it/s]
+[final] M4 tohum=2026: dönem 2 | doğrulama makro F1=0.9464 FPR=0.0714 (168 sn)
+
+--- Seçilen ayarlar ---
+{
+  "M3": {
+    "ogrenme_orani": 3e-05,
+    "batch": 16
+  },
+  "M4": {
+    "ogrenme_orani": 5e-05,
+    "batch": 16
+  }
+}
+
+--- Doğrulama ölçütleri (tohum bazında, eşik 0,50) ---
+model  tohum  en_iyi_donem  ic_dog_makro_f1  makro_f1  yz_kesinlik  yz_duyarlilik  yz_f1  dogruluk  roc_auc    fpr  TN  FP  FN  TP
+   M3     42             3           0.9833    0.9524       0.9419         0.9643 0.9529    0.9524   0.9892 0.0595 158  10   6 162
+   M3    123             2           0.9944    0.9613       0.9755         0.9464 0.9607    0.9613   0.9891 0.0238 164   4   9 159
+   M3   2026             2           0.9833    0.9375       0.9401         0.9345 0.9373    0.9375   0.9886 0.0595 158  10  11 157
+   M4     42             2           0.9778    0.9286       0.9186         0.9405 0.9294    0.9286   0.9856 0.0833 154  14  10 158
+   M4    123             2           0.9667    0.9494       0.9467         0.9524 0.9496    0.9494   0.9887 0.0536 159   9   8 160
+   M4   2026             2           0.9833    0.9464       0.9310         0.9643 0.9474    0.9464   0.9886 0.0714 156  12   6 162
+
+--- Ortalama ± std (3 tohum) ---
+M3 makro_f1=0.9504±0.0120 | yz_kesinlik=0.9525±0.0199 | yz_duyarlilik=0.9484±0.0150 | yz_f1=0.9503±0.0119 | dogruluk=0.9504±0.0120 | roc_auc=0.9890±0.0003 | fpr=0.0476±0.0206
+M4 makro_f1=0.9415±0.0113 | yz_kesinlik=0.9321±0.0141 | yz_duyarlilik=0.9524±0.0119 | yz_f1=0.9421±0.0111 | dogruluk=0.9415±0.0113 | roc_auc=0.9876±0.0018 | fpr=0.0694±0.0150
+
+--- M4 - M3 makro F1 farkı (tohum bazında) ---
+tohum
+42     -0.0238
+123    -0.0119
+2026    0.0089
+ortalama=-0.0089, std=0.0166
+
+Toplam süre: 46.1 dakika
+Grafikler kaydedildi: sonuclar/03_ogrenme_egrileri.png, sonuclar/03_karsilastirma.png
